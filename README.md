@@ -146,6 +146,7 @@ leetcode question's solutions
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3739-count-subarrays-with-majority-element-ii) |
 | [3838-weighted-word-mapping](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3838-weighted-word-mapping) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3875-construct-uniform-parity-array-i) |
 | [3904-smallest-stable-index-ii](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3904-smallest-stable-index-ii) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -380,6 +381,7 @@ leetcode question's solutions
 | [3499-maximize-active-section-with-trade-i](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3499-maximize-active-section-with-trade-i) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3514-number-of-unique-xor-triplets-ii) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3751-total-waviness-of-numbers-in-range-i) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Stack
 |  |
 | ------- |
