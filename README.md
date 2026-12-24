@@ -218,6 +218,7 @@ leetcode question's solutions
 | [0069-sqrtx](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0069-sqrtx) |
 | [0096-unique-binary-search-trees](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0096-unique-binary-search-trees) |
 | [0231-power-of-two](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0319-bulb-switcher) |
 | [0342-power-of-four](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0342-power-of-four) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0836-rectangle-overlap](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0836-rectangle-overlap) |
@@ -571,4 +572,8 @@ leetcode question's solutions
 |  |
 | ------- |
 | [0295-find-median-from-data-stream](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0295-find-median-from-data-stream) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
