@@ -56,6 +56,7 @@ leetcode question's solutions
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0005-longest-palindromic-substring) |
+| [0070-climbing-stairs](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0070-climbing-stairs) |
 | [0095-unique-binary-search-trees-ii](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0096-unique-binary-search-trees) |
 | [0198-house-robber](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0198-house-robber) |
@@ -222,6 +223,7 @@ leetcode question's solutions
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0096-unique-binary-search-trees) |
 | [0231-power-of-two](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0231-power-of-two) |
 | [0319-bulb-switcher](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0319-bulb-switcher) |
@@ -586,4 +588,8 @@ leetcode question's solutions
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0319-bulb-switcher) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
