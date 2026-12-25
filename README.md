@@ -56,6 +56,7 @@ leetcode question's solutions
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0005-longest-palindromic-substring) |
+| [0062-unique-paths](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0070-climbing-stairs) |
 | [0095-unique-binary-search-trees-ii](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0096-unique-binary-search-trees) |
@@ -222,6 +223,7 @@ leetcode question's solutions
 ## Math
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0062-unique-paths) |
 | [0069-sqrtx](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0096-unique-binary-search-trees) |
@@ -592,4 +594,8 @@ leetcode question's solutions
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0070-climbing-stairs) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
