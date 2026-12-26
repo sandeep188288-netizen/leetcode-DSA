@@ -99,6 +99,7 @@ leetcode question's solutions
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3739-count-subarrays-with-majority-element-ii) |
+| [3842-toggle-light-bulbs](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3842-toggle-light-bulbs) |
 ## Array
 |  |
 | ------- |
@@ -157,6 +158,7 @@ leetcode question's solutions
 | [3737-count-subarrays-with-majority-element-i](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3739-count-subarrays-with-majority-element-ii) |
 | [3838-weighted-word-mapping](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3838-weighted-word-mapping) |
+| [3842-toggle-light-bulbs](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3875-construct-uniform-parity-array-i) |
@@ -209,6 +211,7 @@ leetcode question's solutions
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3635-earliest-finish-time-for-land-and-water-rides-ii) |
+| [3842-toggle-light-bulbs](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Trie
@@ -460,6 +463,7 @@ leetcode question's solutions
 | [3612-process-string-with-special-operations-i](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3612-process-string-with-special-operations-i) |
 | [3614-process-string-with-special-operations-ii](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3614-process-string-with-special-operations-ii) |
 | [3838-weighted-word-mapping](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3838-weighted-word-mapping) |
+| [3842-toggle-light-bulbs](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Segment Tree
 |  |
