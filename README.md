@@ -58,6 +58,7 @@ leetcode question's solutions
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0005-longest-palindromic-substring) |
 | [0062-unique-paths](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0062-unique-paths) |
+| [0063-unique-paths-ii](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0070-climbing-stairs) |
 | [0095-unique-binary-search-trees-ii](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0095-unique-binary-search-trees-ii) |
@@ -105,6 +106,7 @@ leetcode question's solutions
 ## Array
 |  |
 | ------- |
+| [0063-unique-paths-ii](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0064-minimum-path-sum) |
 | [0078-subsets](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0136-single-number) |
@@ -506,6 +508,7 @@ leetcode question's solutions
 ## Matrix
 |  |
 | ------- |
+| [0063-unique-paths-ii](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0064-minimum-path-sum) |
 | [0861-score-after-flipping-matrix](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0861-score-after-flipping-matrix) |
 | [1260-shift-2d-grid](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/1260-shift-2d-grid) |
