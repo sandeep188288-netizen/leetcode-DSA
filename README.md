@@ -52,6 +52,7 @@ leetcode question's solutions
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3838-weighted-word-mapping](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3838-weighted-word-mapping) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3894-traffic-signal-color](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -265,6 +266,7 @@ leetcode question's solutions
 | [3870-count-commas-in-range](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3894-traffic-signal-color) |
 ## Tree
 |  |
 | ------- |
@@ -467,6 +469,7 @@ leetcode question's solutions
 | [3838-weighted-word-mapping](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3838-weighted-word-mapping) |
 | [3842-toggle-light-bulbs](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3894-traffic-signal-color) |
 ## Segment Tree
 |  |
 | ------- |
