@@ -169,6 +169,7 @@ leetcode question's solutions
 | [3875-construct-uniform-parity-array-i](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3875-construct-uniform-parity-array-i) |
 | [3904-smallest-stable-index-ii](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3904-smallest-stable-index-ii) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Counting
 |  |
 | ------- |
@@ -441,6 +442,7 @@ leetcode question's solutions
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3739-count-subarrays-with-majority-element-ii) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3904-smallest-stable-index-ii](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3904-smallest-stable-index-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Bit Manipulation
 |  |
 | ------- |
