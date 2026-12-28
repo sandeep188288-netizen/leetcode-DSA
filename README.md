@@ -66,6 +66,7 @@ leetcode question's solutions
 | [0198-house-robber](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0213-house-robber-ii) |
 | [0279-perfect-squares](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0279-perfect-squares) |
+| [0416-partition-equal-subset-sum](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0494-target-sum) |
 | [0746-min-cost-climbing-stairs](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0746-min-cost-climbing-stairs) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/1277-count-square-submatrices-with-all-ones) |
@@ -116,6 +117,7 @@ leetcode question's solutions
 | [0213-house-robber-ii](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0213-house-robber-ii) |
 | [0260-single-number-iii](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0260-single-number-iii) |
 | [0347-top-k-frequent-elements](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0347-top-k-frequent-elements) |
+| [0416-partition-equal-subset-sum](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0416-partition-equal-subset-sum) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0494-target-sum](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0494-target-sum) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0532-k-diff-pairs-in-an-array) |
@@ -626,6 +628,7 @@ leetcode question's solutions
 |  |
 | ------- |
 | [0279-perfect-squares](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0279-perfect-squares) |
+| [0416-partition-equal-subset-sum](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0494-target-sum) |
 ## Complete Knapsack
 |  |
@@ -634,5 +637,6 @@ leetcode question's solutions
 ## 0-1 Knapsack
 |  |
 | ------- |
+| [0416-partition-equal-subset-sum](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
