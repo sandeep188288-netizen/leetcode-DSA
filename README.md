@@ -65,6 +65,7 @@ leetcode question's solutions
 | [0096-unique-binary-search-trees](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0096-unique-binary-search-trees) |
 | [0198-house-robber](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0213-house-robber-ii) |
+| [0279-perfect-squares](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0279-perfect-squares) |
 | [0746-min-cost-climbing-stairs](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0746-min-cost-climbing-stairs) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
@@ -239,6 +240,7 @@ leetcode question's solutions
 | [0070-climbing-stairs](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0096-unique-binary-search-trees) |
 | [0231-power-of-two](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0231-power-of-two) |
+| [0279-perfect-squares](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0279-perfect-squares) |
 | [0319-bulb-switcher](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0319-bulb-switcher) |
 | [0342-power-of-four](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0342-power-of-four) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -319,6 +321,7 @@ leetcode question's solutions
 |  |
 | ------- |
 | [0111-minimum-depth-of-binary-tree](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0279-perfect-squares](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0279-perfect-squares) |
 | [0404-sum-of-left-leaves](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0404-sum-of-left-leaves) |
 | [0429-n-ary-tree-level-order-traversal](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0429-n-ary-tree-level-order-traversal) |
 | [0449-serialize-and-deserialize-bst](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0449-serialize-and-deserialize-bst) |
@@ -616,4 +619,12 @@ leetcode question's solutions
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0062-unique-paths) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0279-perfect-squares) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0279-perfect-squares) |
 <!---LeetCode Topics End-->
