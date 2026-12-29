@@ -1,39 +1,23 @@
-
 class Solution {
-    public int findTargetSumWays(int[] nums, int target) {
-        int sum = 0;
-        for(int x : nums) sum += x;
-
-        if(Math.abs(target) > sum) return 0;
-        if((sum + target) % 2 != 0) return 0;
-
-        int n = nums.length;
-        int s = (sum + target) / 2;
-
-        int[][] dp = new int[n][s + 1];
-
-        for(int i = 0; i < n; i++)
-            Arrays.fill(dp[i], -1);
-
-        return subset(0, nums, s, dp);
-    }
-
-    public int subset(int i, int[] arr, int target, int[][] dp) {
-        if(i == arr.length) {
-            if(target == 0) return 1;
+    static int sum;
+    public int ways(int i, int[] arr, int res, int target, int[][] dp) {
+        if(i==arr.length){
+            if(res==target) return 1; // 1 valid way
             else return 0;
         }
-
-        if(dp[i][target] != -1)
-            return dp[i][target];
-
-        int skip = subset(i + 1, arr, target, dp);
-
-        int pick = 0;
-
-        if(target - arr[i] >= 0)
-            pick = subset(i + 1, arr, target - arr[i], dp);
-
-        return dp[i][target] = pick + skip;
+        if(dp[i][res+sum]!=-1) return dp[i][res+sum];
+        int add = ways(i+1,arr,res+arr[i],target,dp);
+        int sub = ways(i+1,arr,res-arr[i],target,dp);
+        return dp[i][res+sum] = add+sub;
+    }
+    public int findTargetSumWays(int[] arr, int target) {
+        // i -> 0 to n-1 | res = -sum to sum
+        // dp[i][target+sum] -> ways(i,res)
+        sum = 0; int n = arr.length;
+        for(int ele : arr) sum += ele;
+        int[][] dp = new int[n][2*sum+1];
+        for(int i=0;i<dp.length;i++)
+            for(int j=0;j<dp[0].length;j++) dp[i][j] = -1;
+        return ways(0,arr,0,target,dp);
     }
 }
