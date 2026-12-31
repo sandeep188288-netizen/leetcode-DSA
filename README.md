@@ -561,6 +561,7 @@ leetcode question's solutions
 | [0547-number-of-provinces](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/0841-keys-and-rooms) |
 | [1719-number-of-ways-to-reconstruct-a-tree](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/1719-number-of-ways-to-reconstruct-a-tree) |
+| [1791-find-center-of-star-graph](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/1971-find-if-path-exists-in-graph) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sandeep188288-netizen/leetcode-DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Monotonic Stack
